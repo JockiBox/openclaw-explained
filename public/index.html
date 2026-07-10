@@ -262,6 +262,77 @@
   .door-bad{background:#fbe4de;border:1px solid var(--rust);color:var(--rust-deep)}
   .door-wait{background:#f2ebe1;border:1px solid #d8cab5;color:#5c4f42;font-weight:400}
 
+  /* Widget: Tool Chain Visualizer */
+  .ch-scenarios{display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
+  .ch-scn{text-align:left;font-family:var(--sans);font-size:14px;padding:12px 16px;border:1.5px solid var(--line);
+    border-radius:9px;cursor:pointer;background:#fbf7f1;transition:all .15s;color:var(--ink);display:flex;align-items:center;gap:10px}
+  .ch-scn:hover{border-color:var(--gold)}
+  .ch-scn.on{border-color:var(--sea);background:#eef3f1;font-weight:700}
+  .ch-scn .ch-icon{font-size:20px;flex:0 0 28px;text-align:center}
+  .ch-pipeline{display:flex;align-items:center;gap:0;margin:20px 0;overflow-x:auto;padding:10px 0}
+  .ch-step{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:100px;position:relative}
+  .ch-box{width:96px;height:56px;border-radius:10px;border:2px solid var(--line);background:var(--card);
+    display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;
+    font-weight:700;color:#5c4f42;transition:all .4s;text-align:center;padding:4px 6px;line-height:1.2}
+  .ch-box.on{border-color:var(--rust);background:var(--rust);color:#fff;box-shadow:0 3px 12px rgba(192,73,43,.3)}
+  .ch-box.done{border-color:var(--sea);background:#e7f0ec;color:var(--sea-deep)}
+  .ch-lbl{font-family:var(--sans);font-size:10px;color:#8a7a66;text-align:center;max-width:100px}
+  .ch-arrow{font-size:18px;color:var(--gold);font-weight:800;flex:0 0 24px;text-align:center;margin-top:-16px}
+  .ch-arrow.on{color:var(--rust)}
+  .ch-notepad{margin-top:16px;background:var(--ink);border-radius:11px;padding:16px 18px;min-height:80px;
+    transition:all .3s}
+  .ch-np-label{font-family:var(--sans);font-size:11px;text-transform:uppercase;letter-spacing:.05em;
+    color:var(--gold);font-weight:700;margin-bottom:8px}
+  .ch-np-entry{font-family:var(--sans);font-size:13px;color:#f4ead9;line-height:1.55;padding:6px 10px;
+    border-left:3px solid var(--sea);margin:6px 0;background:rgba(47,107,107,.12);border-radius:0 6px 6px 0;
+    animation:pop .3s}
+  .ch-np-think{border-left-color:var(--gold);background:rgba(201,138,43,.1)}
+  .ch-status{font-family:var(--sans);font-size:14px;padding:12px 15px;border-radius:8px;margin-top:14px;
+    min-height:22px;line-height:1.5;background:#eef3f1;border:1px solid #bcd6d0;color:var(--sea-deep)}
+  .ch-controls{display:flex;gap:10px;margin-top:14px;align-items:center}
+  .ch-counter{font-family:var(--sans);font-size:12px;color:#8a7a66;margin-left:auto}
+
+  /* Widget: Build-an-Agent Wizard */
+  .wz-progress{display:flex;gap:4px;margin-bottom:22px}
+  .wz-dot{flex:1;height:6px;border-radius:3px;background:#e0d5c6;transition:background .3s}
+  .wz-dot.done{background:var(--sea)}
+  .wz-dot.cur{background:var(--gold)}
+  .wz-step-label{font-family:var(--sans);font-size:12px;color:#8a7a66;margin-bottom:14px;font-weight:600}
+  .wz-body{display:flex;gap:24px;min-height:260px}
+  .wz-left{flex:1;min-width:0}
+  .wz-right{flex:0 0 280px;background:var(--code-bg);border-radius:11px;padding:16px 18px;overflow-y:auto;
+    font-family:var(--mono);font-size:12px;color:var(--code-ink);line-height:1.7}
+  .wz-right .wz-r-label{font-family:var(--sans);font-size:11px;text-transform:uppercase;letter-spacing:.05em;
+    color:var(--gold);font-weight:700;margin-bottom:8px}
+  .wz-input{width:100%;font-family:var(--serif);font-size:16px;padding:11px 14px;border:1.5px solid var(--line);
+    border-radius:8px;background:#fbf7f1;box-sizing:border-box}
+  .wz-input:focus{outline:none;border-color:var(--grape)}
+  .wz-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .wz-card{border:2px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;
+    transition:all .15s;background:#fbf7f1;font-family:var(--sans)}
+  .wz-card:hover{border-color:var(--gold)}
+  .wz-card.on{border-color:var(--sea);background:#eef3f1}
+  .wz-card .wz-cn{font-weight:800;font-size:14px;margin-bottom:3px}
+  .wz-card .wz-cd{font-size:12px;color:#8a7a66;line-height:1.4}
+  .wz-toggles{display:flex;flex-direction:column;gap:8px}
+  .wz-tog{display:flex;align-items:center;gap:12px;padding:10px 14px;border:1.5px solid var(--line);
+    border-radius:9px;cursor:pointer;font-family:var(--sans);background:#fbf7f1;transition:all .15s}
+  .wz-tog.on{border-color:var(--sea);background:#eef3f1}
+  .wz-tog .wz-sw{width:38px;height:22px;border-radius:12px;background:#ccbda6;position:relative;flex:0 0 38px;transition:background .2s}
+  .wz-tog.on .wz-sw{background:var(--sea)}
+  .wz-tog .wz-knob{position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .2s}
+  .wz-tog.on .wz-knob{left:19px}
+  .wz-tog .wz-tn{font-weight:700;font-size:13px}
+  .wz-tog .wz-td{font-size:11px;color:#8a7a66}
+  .wz-nav{display:flex;gap:10px;margin-top:18px}
+  .wz-review{font-family:var(--mono);font-size:12.5px;line-height:1.7;background:var(--code-bg);color:var(--code-ink);
+    border-radius:11px;padding:18px 20px;white-space:pre-wrap;position:relative}
+  .wz-review .wz-copy{position:absolute;top:10px;right:10px;font-family:var(--sans);font-size:11px;
+    background:rgba(255,255,255,.12);color:#f4ead9;border:1px solid rgba(255,255,255,.15);border-radius:6px;
+    padding:4px 10px;cursor:pointer;transition:background .15s}
+  .wz-review .wz-copy:hover{background:rgba(255,255,255,.22)}
+  @media(max-width:940px){.wz-body{flex-direction:column}.wz-right{flex:none}.wz-cards{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -279,9 +350,11 @@
   <a href="#ch1"><span class="num">01</span>What OpenClaw even is</a>
   <a href="#ch2"><span class="num">02</span>The switchboard (Gateway)</a>
   <a href="#ch3"><span class="num">03</span>The loop <span class="pin">▶ live</span></a>
+  <a href="#chainWidget" style="padding-left:24px"><span class="num"> </span>Tool chains <span class="pin">▶ live</span></a>
 
   <a href="#ch4" class="sec">Part II · The Notebook</a>
   <a href="#ch4"><span class="num">04</span>The files that make it "it"</a>
+  <a href="#wizardWidget" style="padding-left:24px"><span class="num"> </span>Build an agent <span class="pin">▶ live</span></a>
   <a href="#ch5"><span class="num">05</span>How it remembers <span class="pin">▶ live</span></a>
   <a href="#ch6"><span class="num">06</span>The window <span class="pin">▶ live</span></a>
 
@@ -535,6 +608,33 @@ openclaw agent --message <span class="s">"What can you do?"</span></pre>
   </div>
 </div>
 
+<h3>But what happens when a task needs <em>multiple</em> tools?</h3>
+<p>The assembly line above shows one pass. Real work usually chains several tools together — the brain thinks, uses a tool, reads the result, thinks again, uses another tool, and so on until it has everything it needs. Click a scenario below and watch the full chain play out:</p>
+
+<div class="widget" id="chainWidget">
+  <div class="wt">Interactive: pick a task, watch the tool chain execute step by step <span class="tag">click to animate</span></div>
+  <div class="wbody">
+    <div class="ch-scenarios">
+      <button class="ch-scn" data-s="0"><span class="ch-icon">&#x1F50D;</span>"Search the web for today's news and summarize it"</button>
+      <button class="ch-scn" data-s="1"><span class="ch-icon">&#x1F41B;</span>"Find that file I was working on, fix the bug, and run the tests"</button>
+      <button class="ch-scn" data-s="2"><span class="ch-icon">&#x2601;</span>"Check the weather in Boise and text Owen about it"</button>
+    </div>
+    <div class="ch-pipeline" id="chPipeline"></div>
+    <div class="ch-notepad" id="chNotepad">
+      <div class="ch-np-label">The brain's working notepad</div>
+      <div id="chNpEntries"></div>
+    </div>
+    <div class="ch-status" id="chStatus">Pick a scenario above. Then step through it — or let it play automatically.</div>
+    <div class="ch-controls">
+      <button class="btn" id="chStep" disabled>Step through</button>
+      <button class="btn ghost" id="chPlay" disabled>Auto-play</button>
+      <button class="btn ghost" id="chReset" disabled>Reset</button>
+      <span class="ch-counter" id="chCounter"></span>
+    </div>
+    <div class="cap">This is the "loop within the loop" — the brain keeps going until it has enough info to answer. Each tool call adds to the notepad. The brain re-reads it all before deciding what to do next.</div>
+  </div>
+</div>
+
 <h3>The one rule that explains "why is it ignoring me?"</h3>
 <p>Notice the assembly line runs <em>one message at a time</em>. If you fire off a second message before the first finishes, the second one <strong>waits in line</strong>. It doesn't cut ahead. To you it can look like the agent went deaf — but it's just finishing the first job before starting yours.</p>
 
@@ -607,6 +707,26 @@ openclaw agent --message <span class="s">"Search the web for today's date, then 
       <div class="bb-pv-text" id="bbText"></div>
     </div>
     <div class="cap">Every file you switch on gets packed into the briefing on <em>every</em> reply. Turn them off and watch the agent lose that part of itself — that's exactly what the brain does or doesn't "see."</div>
+  </div>
+</div>
+
+<h3>Build one yourself — right now</h3>
+<p>Theory's done. Let's actually configure an agent, step by step. Name it, pick a brain, give it a personality, choose its tools. Watch the file tree and config build up as you go.</p>
+
+<div class="widget" id="wizardWidget">
+  <div class="wt">Interactive: configure an agent in 5 steps <span class="tag">build it live</span></div>
+  <div class="wbody">
+    <div class="wz-progress" id="wzProgress"></div>
+    <div class="wz-step-label" id="wzStepLabel"></div>
+    <div class="wz-body">
+      <div class="wz-left" id="wzLeft"></div>
+      <div class="wz-right">
+        <div class="wz-r-label">Live preview</div>
+        <div id="wzPreview">Your agent will appear here as you build it...</div>
+      </div>
+    </div>
+    <div class="wz-nav" id="wzNav"></div>
+    <div class="cap">These are the real files and real folder structure. When you're done, the command at the end is the actual command you'd run.</div>
   </div>
 </div>
 
@@ -1669,6 +1789,225 @@ wc -l ~/.openclaw/workspace/*.md   <span class="c"># line counts — long ones a
     }
   });
   render();
+})();
+
+/* =========================================================
+   WIDGET 11 · Tool Chain Visualizer (Ch3)
+   ========================================================= */
+(function(){
+  var scenarios = [
+    { name:"Web search + summarize",
+      steps:[
+        {tool:"Brain",lbl:"reads your request",note:"User wants today's news summarized. I need to search the web first.",type:"think"},
+        {tool:"web_search",lbl:"queries the web",note:"Searching: 'today\'s top news headlines'...",type:"tool"},
+        {tool:"Brain",lbl:"reads search results",note:"Got 8 results. Let me read the top 3 for detail.",type:"think"},
+        {tool:"web_fetch",lbl:"reads article",note:"Fetching full text of top article about market rally...",type:"tool"},
+        {tool:"Brain",lbl:"composes summary",note:"I have enough. Composing a 3-bullet summary with sources.",type:"think"},
+        {tool:"Reply",lbl:"sends answer",note:"Done. Summary delivered with 3 headlines and source links.",type:"reply"}
+      ]},
+    { name:"Find file, fix bug, test",
+      steps:[
+        {tool:"Brain",lbl:"reads your request",note:"User wants me to find yesterday's file, fix a bug, and run tests. Start by searching memory.",type:"think"},
+        {tool:"memory\nsearch",lbl:"checks notes",note:"Searching memory for recent file work... Found: 'auth-handler.ts edited yesterday.'",type:"tool"},
+        {tool:"read",lbl:"opens the file",note:"Reading auth-handler.ts... Found the bug on line 42: missing null check.",type:"tool"},
+        {tool:"Brain",lbl:"plans the fix",note:"I see the issue. Line 42 dereferences user.session without checking if session exists. Adding a guard.",type:"think"},
+        {tool:"edit",lbl:"writes the fix",note:"Patched line 42: added 'if (!user.session) return null;' before the dereference.",type:"tool"},
+        {tool:"exec",lbl:"runs tests",note:"Running 'npm test'... 47 passed, 0 failed. All green.",type:"tool"},
+        {tool:"Reply",lbl:"reports back",note:"Done. Bug fixed, tests passing. Here's what I changed and why.",type:"reply"}
+      ]},
+    { name:"Weather + send message",
+      steps:[
+        {tool:"Brain",lbl:"reads your request",note:"User wants Boise weather and a text to Owen about it. Check weather first.",type:"think"},
+        {tool:"web_fetch",lbl:"gets weather",note:"Fetching wttr.in/Boise... Current: 92F, sunny, UV index high.",type:"tool"},
+        {tool:"Brain",lbl:"composes message",note:"Got the weather. Composing a short, useful text for Owen: hot day, UV warning.",type:"think"},
+        {tool:"message",lbl:"sends via Telegram",note:"Sending to Owen: 'Boise today: 92F and sunny. UV is high -- hat and water if you're outside.'",type:"tool"},
+        {tool:"Reply",lbl:"confirms sent",note:"Done. Weather checked, message sent to Owen on Telegram.",type:"reply"}
+      ]}
+  ];
+  var pipeline=document.getElementById('chPipeline');
+  var notepad=document.getElementById('chNpEntries');
+  var status=document.getElementById('chStatus');
+  var stepBtn=document.getElementById('chStep');
+  var playBtn=document.getElementById('chPlay');
+  var resetBtn=document.getElementById('chReset');
+  var counter=document.getElementById('chCounter');
+  var scnBtns=document.querySelectorAll('.ch-scn');
+  if(!pipeline) return;
+  var cur=-1, si=0, playing=false, playTimer=null;
+  function buildPipeline(idx){
+    var s=scenarios[idx]; pipeline.innerHTML=''; notepad.innerHTML='';
+    s.steps.forEach(function(st,i){
+      if(i>0){ var ar=document.createElement('span'); ar.className='ch-arrow'; ar.textContent='\u2192'; pipeline.appendChild(ar); }
+      var d=document.createElement('div'); d.className='ch-step';
+      var b=document.createElement('div'); b.className='ch-box'; b.innerHTML=st.tool;
+      var l=document.createElement('div'); l.className='ch-lbl'; l.textContent=st.lbl;
+      d.appendChild(b); d.appendChild(l); pipeline.appendChild(d);
+    });
+    si=0; updateCounter(s);
+    status.textContent='Click "Step through" to walk the chain, or "Auto-play" to watch it run.';
+    stepBtn.disabled=false; playBtn.disabled=false; resetBtn.disabled=false;
+  }
+  function updateCounter(s){ counter.textContent='Step '+Math.min(si+1,s.steps.length)+' of '+s.steps.length; }
+  function doStep(){
+    if(cur<0) return;
+    var s=scenarios[cur];
+    if(si>=s.steps.length){ stopPlay(); return; }
+    var boxes=pipeline.querySelectorAll('.ch-box');
+    var arrows=pipeline.querySelectorAll('.ch-arrow');
+    boxes.forEach(function(b,i){ b.classList.toggle('on',i===si); if(i<si) b.classList.add('done'); });
+    arrows.forEach(function(a,i){ a.classList.toggle('on',i===si-1); });
+    var st=s.steps[si];
+    var entry=document.createElement('div');
+    entry.className='ch-np-entry'+(st.type==='think'?' ch-np-think':'');
+    entry.innerHTML='<b>'+(st.type==='think'?'Brain thinks':'Tool: '+st.tool.replace('\n',' '))+'</b> \u2014 '+st.note;
+    notepad.appendChild(entry);
+    status.innerHTML=st.type==='think'?'The brain reviews everything it knows so far and decides what to do next...':st.type==='reply'?'The brain has enough info. Sending the final answer.':'Running <b>'+st.tool.replace('\n',' ')+'</b> \u2014 the result gets added to the notepad below.';
+    si++; updateCounter(s);
+    if(si>=s.steps.length){ stepBtn.disabled=true; playBtn.disabled=true; status.innerHTML+=' <b>Chain complete.</b>'; stopPlay(); }
+  }
+  function stopPlay(){ playing=false; if(playTimer) clearInterval(playTimer); playTimer=null; playBtn.textContent='Auto-play'; }
+  scnBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      stopPlay();
+      var idx=parseInt(b.getAttribute('data-s'),10);
+      cur=idx; scnBtns.forEach(function(bb){bb.classList.toggle('on',bb===b);});
+      buildPipeline(idx);
+    });
+  });
+  stepBtn.addEventListener('click',function(){ doStep(); });
+  playBtn.addEventListener('click',function(){
+    if(playing){ stopPlay(); return; }
+    playing=true; playBtn.textContent='Pause';
+    doStep();
+    playTimer=setInterval(function(){ if(si>=scenarios[cur].steps.length){ stopPlay(); return; } doStep(); },1800);
+  });
+  resetBtn.addEventListener('click',function(){ stopPlay(); if(cur>=0) buildPipeline(cur); });
+})();
+
+/* =========================================================
+   WIDGET 12 · Build-an-Agent Wizard (Ch4)
+   ========================================================= */
+(function(){
+  var wzLeft=document.getElementById('wzLeft');
+  var wzPreview=document.getElementById('wzPreview');
+  var wzProgress=document.getElementById('wzProgress');
+  var wzStepLabel=document.getElementById('wzStepLabel');
+  var wzNav=document.getElementById('wzNav');
+  if(!wzLeft) return;
+  var STEPS=5, step=0;
+  var state={name:'',model:'',modelLabel:'',soul:'',tools:[]};
+  var models=[
+    {id:'sonnet',name:'Claude Sonnet',desc:'Fast, affordable, great for daily work',cost:'$$'},
+    {id:'opus',name:'Claude Opus',desc:'Smartest. Complex reasoning and strategy',cost:'$$$$'},
+    {id:'gpt4o',name:'GPT-4o',desc:'OpenAI alternative. Strong all-rounder',cost:'$$$'},
+    {id:'local',name:'Local (Ollama)',desc:'Free, private, runs on your hardware',cost:'Free'}
+  ];
+  var tools=[
+    {id:'web',name:'Web search',desc:'Search and fetch from the internet'},
+    {id:'files',name:'File access',desc:'Read, write, and edit files'},
+    {id:'shell',name:'Shell commands',desc:'Run terminal commands (exec)'},
+    {id:'browser',name:'Browser',desc:'Control a web browser'},
+    {id:'messaging',name:'Messaging',desc:'Send messages via chat apps'}
+  ];
+  function updateProgress(){
+    wzProgress.innerHTML='';
+    for(var i=0;i<STEPS;i++){
+      var d=document.createElement('div');
+      d.className='wz-dot'+(i<step?' done':'')+(i===step?' cur':'');
+      wzProgress.appendChild(d);
+    }
+  }
+  function updatePreview(){
+    var lines=[];
+    lines.push('<span style="color:var(--gold);font-weight:700">~/.openclaw/</span>');
+    if(state.name){
+      var slug=state.name.toLowerCase().replace(/[^a-z0-9]/g,'-').replace(/-+/g,'-').replace(/^-|-$/g,'')||'my-agent';
+      lines.push('  agents/');
+      lines.push('    <span style="color:#fff;font-weight:700">'+slug+'/</span>');
+      lines.push('      agent/');
+      if(state.soul) lines.push('        <span style="color:var(--sea)">SOUL.md</span> <span style="color:#8a7a66">\u2714</span>');
+      else lines.push('        <span style="color:#8a7a66">SOUL.md</span>');
+      lines.push('        <span style="color:#8a7a66">AGENTS.md</span>');
+      if(state.model) lines.push('        <span style="color:#8a7a66">config: '+state.modelLabel+'</span>');
+      if(state.tools.length>0){
+        lines.push('      skills/');
+        state.tools.forEach(function(t){ lines.push('        <span style="color:var(--sea)">'+t+'</span>'); });
+      }
+      lines.push('      workspace/');
+      lines.push('        MEMORY.md');
+    } else {
+      lines.push('  <span style="color:#8a7a66">name your agent to see the tree...</span>');
+    }
+    wzPreview.innerHTML=lines.join('\n');
+  }
+  function renderStep(){
+    updateProgress(); wzNav.innerHTML='';
+    var labels=['Step 1 of 5: Name your agent','Step 2 of 5: Pick a brain','Step 3 of 5: Write a personality','Step 4 of 5: Choose tools','Step 5 of 5: Review your agent'];
+    wzStepLabel.textContent=labels[step];
+    if(step===0){
+      wzLeft.innerHTML='<p style="font-family:var(--sans);font-size:15px;color:#5c4f42;margin:0 0 12px">What should this agent be called? This becomes its folder name and identity.</p><input class="wz-input" id="wzName" type="text" placeholder="e.g. ops, finance, writer, research" value="'+state.name+'" maxlength="30">';
+      document.getElementById('wzName').addEventListener('input',function(e){ state.name=e.target.value.trim(); updatePreview(); });
+    } else if(step===1){
+      var h='<p style="font-family:var(--sans);font-size:15px;color:#5c4f42;margin:0 0 12px">Which AI brain should power it? You can always change this later.</p><div class="wz-cards">';
+      models.forEach(function(m){
+        h+='<div class="wz-card'+(state.model===m.id?' on':'')+'" data-m="'+m.id+'" data-ml="'+m.name+'"><div class="wz-cn">'+m.name+' <span style="font-size:12px;color:var(--gold);font-weight:600">'+m.cost+'</span></div><div class="wz-cd">'+m.desc+'</div></div>';
+      });
+      h+='</div>'; wzLeft.innerHTML=h;
+      wzLeft.querySelectorAll('.wz-card').forEach(function(c){
+        c.addEventListener('click',function(){
+          state.model=c.getAttribute('data-m'); state.modelLabel=c.getAttribute('data-ml');
+          wzLeft.querySelectorAll('.wz-card').forEach(function(cc){cc.classList.toggle('on',cc===c);});
+          updatePreview();
+        });
+      });
+    } else if(step===2){
+      wzLeft.innerHTML='<p style="font-family:var(--sans);font-size:15px;color:#5c4f42;margin:0 0 12px">How should this agent talk? Write one or two sentences. This becomes SOUL.md.</p><textarea class="wz-input" id="wzSoul" rows="4" placeholder="e.g. You\'re direct and helpful. You skip filler and get to the point. When you\'re unsure, you say so.">'+state.soul+'</textarea>';
+      document.getElementById('wzSoul').addEventListener('input',function(e){ state.soul=e.target.value; updatePreview(); });
+    } else if(step===3){
+      var h='<p style="font-family:var(--sans);font-size:15px;color:#5c4f42;margin:0 0 12px">What should this agent be able to do? Toggle the tools it needs.</p><div class="wz-toggles">';
+      tools.forEach(function(t){
+        var on=state.tools.indexOf(t.id)>=0;
+        h+='<div class="wz-tog'+(on?' on':'')+'" data-t="'+t.id+'"><div class="wz-sw"><div class="wz-knob"></div></div><div><div class="wz-tn">'+t.name+'</div><div class="wz-td">'+t.desc+'</div></div></div>';
+      });
+      h+='</div>'; wzLeft.innerHTML=h;
+      wzLeft.querySelectorAll('.wz-tog').forEach(function(tg){
+        tg.addEventListener('click',function(){
+          var tid=tg.getAttribute('data-t'), idx=state.tools.indexOf(tid);
+          if(idx>=0) state.tools.splice(idx,1); else state.tools.push(tid);
+          tg.classList.toggle('on',state.tools.indexOf(tid)>=0);
+          updatePreview();
+        });
+      });
+    } else if(step===4){
+      var slug=state.name?state.name.toLowerCase().replace(/[^a-z0-9]/g,'-').replace(/-+/g,'-').replace(/^-|-$/g,''):'my-agent';
+      var cmd='openclaw agent create '+slug;
+      if(state.model) cmd+=' --model '+state.model;
+      var review='<span style="color:var(--gold);font-weight:700">Your agent: '+( state.name||'(unnamed)')+'</span>\n';
+      review+='\n<span style="color:#8a7a66">Brain:</span> '+(state.modelLabel||'(not selected)');
+      review+='\n<span style="color:#8a7a66">Personality:</span> '+(state.soul?'"'+state.soul.substring(0,80)+(state.soul.length>80?'...':'')+'"':'(none)');
+      review+='\n<span style="color:#8a7a66">Tools:</span> '+(state.tools.length>0?state.tools.join(', '):'(none selected)');
+      review+='\n\n<span style="color:var(--sea);font-weight:700">Command to create it:</span>';
+      review+='\n<span style="color:#fff">$ '+cmd+'</span>';
+      review+='\n\n<span style="color:#8a7a66">Then write your SOUL.md and AGENTS.md in the folder.</span>';
+      wzLeft.innerHTML='<p style="font-family:var(--sans);font-size:15px;color:#5c4f42;margin:0 0 12px">Here\'s everything you configured. This is the real setup.</p><div class="wz-review" id="wzReviewBox"><button class="wz-copy" id="wzCopyBtn">Copy command</button>'+review+'</div>';
+      var copyBtn=document.getElementById('wzCopyBtn');
+      if(copyBtn) copyBtn.addEventListener('click',function(){
+        navigator.clipboard.writeText(cmd).then(function(){copyBtn.textContent='Copied!';setTimeout(function(){copyBtn.textContent='Copy command';},1500);});
+      });
+    }
+    // Nav buttons
+    var navH='';
+    if(step>0) navH+='<button class="btn ghost" id="wzPrev">Back</button>';
+    if(step<STEPS-1) navH+='<button class="btn" id="wzNext">'+(step===0&&!state.name?'Skip':'Next')+'</button>';
+    if(step===STEPS-1) navH+='<button class="btn ghost" id="wzRestart">Start over</button>';
+    wzNav.innerHTML=navH;
+    var prev=document.getElementById('wzPrev'), next=document.getElementById('wzNext'), restart=document.getElementById('wzRestart');
+    if(prev) prev.addEventListener('click',function(){ step--; renderStep(); });
+    if(next) next.addEventListener('click',function(){ step++; renderStep(); });
+    if(restart) restart.addEventListener('click',function(){ step=0; state={name:'',model:'',modelLabel:'',soul:'',tools:[]}; updatePreview(); renderStep(); });
+    updatePreview();
+  }
+  renderStep();
 })();
 
 </script>
